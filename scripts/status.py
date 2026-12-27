@@ -9,7 +9,7 @@ import urllib.request
 SITES = [
     ("BeatMind", "https://www.beatmind.tech"),
     ("Kanata", "https://kanata.studio"),
-    ("Portfolio", "https://parth-tiwari-1.vercel.app"),
+    ("Portfolio", "https://www.parthtiwari.com"),
     ("Tabla Tuner", "https://tabla-tuner.vercel.app"),
     ("Tathya", "https://tathya-1.vercel.app"),
 ]

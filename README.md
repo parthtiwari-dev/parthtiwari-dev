@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://parth-tiwari-1.vercel.app/"><img alt="Parth Tiwari. I build whole products. Open to roles. Full-Stack Lead AI Developer (contract) at Stick and Dot, building Kanata." src="assets/hero.svg" width="100%"></a>
+<a href="https://www.parthtiwari.com/"><img alt="Parth Tiwari. I build whole products. Open to roles. Full-Stack Lead AI Developer (contract) at Stick and Dot, building Kanata." src="assets/hero.svg" width="100%"></a>
 
-<a href="https://parth-tiwari-1.vercel.app/"><img alt="Portfolio" src="assets/pill-portfolio.svg" height="48"></a>&nbsp;<a href="https://kanata.studio"><img alt="Kanata" src="assets/pill-kanata.svg" height="48"></a>&nbsp;<a href="https://www.linkedin.com/in/parth-tiwar1"><img alt="LinkedIn" src="assets/pill-linkedin.svg" height="48"></a>&nbsp;<a href="mailto:parthti2003@gmail.com"><img alt="Email" src="assets/pill-email.svg" height="48"></a>
+<a href="https://www.parthtiwari.com/"><img alt="Portfolio" src="assets/pill-portfolio.svg" height="48"></a>&nbsp;<a href="https://kanata.studio"><img alt="Kanata" src="assets/pill-kanata.svg" height="48"></a>&nbsp;<a href="https://www.linkedin.com/in/parth-tiwar1"><img alt="LinkedIn" src="assets/pill-linkedin.svg" height="48"></a>&nbsp;<a href="mailto:parthti2003@gmail.com"><img alt="Email" src="assets/pill-email.svg" height="48"></a>
 
 <img alt="Live check of five things I have shipped, redrawn once a day." src="assets/status.svg" width="100%">
 
